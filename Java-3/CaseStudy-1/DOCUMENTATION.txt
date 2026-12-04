@@ -1,0 +1,39 @@
+DOCUMENTATION
+1.Started with Menu method in main class which is Exec.java
+2.Then the menu being called from Menu class
+2.1 With method display()
+
+#Lot Manager
+In this class the lotmanager creation is there and only one instance of the manager can be created by using private constructor
+*When program runs the manager can login with credentials only
+*He also has employee count
+
+Sub class in Lot manager:
+1)A maximum of 5 users can be created
+2)User can be validated
+#)
+@Objective 19/03/2026
+!.Create employee creation and user creation completely for both manager and employee,and methods in it
+@.Structure plan for Parking system
+Now I want to introduce Employee creation in Lot Manager with "Emp" object 
+
+Employees are being created by managers and users by Employees
+but users by manager need also to be created
+
+
+20/03/26
+Objectives:
+!)All logouts working successfully
+1)Now the users are being created with the limit and so does employees
+Changes:
+Now the users can be created only when both manager and atleast single employee exists 
+in that way the users can be managed
+@)User need to displayed his userID after creation and userID not needed to be login
+
+upto here the manger can create employees and emps can create users so from here the users need to be logged in and need to book spots
+
+wait I am exhausted to always login as manager and create employees and users what if we store the emps logins and users login id and validate them?
+
+@)The first user is not crating properly
+//It is resolved//No it is not
+$$$$-----PARKING SPOT-----$$$$
